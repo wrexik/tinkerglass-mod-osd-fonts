@@ -198,4 +198,6 @@ OSD_ARM_SYSROOT=/ pnpm exec node --import tsx --import ./host/leftovers.ts --tes
 ```
 
 Actual N3 glyph rendering, live reload and restoration of stock icons still
-need verification on firmware 01.00.0900.
+need verification on hardware. The current bench target is firmware 01.00.0900;
+the manifest lists the two N3 versions supported by tinkerglass, 01.00.0900 and
+01.00.1500, with a static check only for 01.00.1500 so far.

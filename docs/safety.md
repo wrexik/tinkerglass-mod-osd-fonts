@@ -1,8 +1,10 @@
 # Goggles N3 bench build
 
-The local alpha targets zv300 firmware 01.00.0900 only. The public release
-manifest still targets Goggles 3. Run this from the SDK checkout with
-OSD Fonts in mods-external/osd-fonts.
+The local alpha lists the two zv300 firmware versions supported by
+tinkerglass: 01.00.0900 and 01.00.1500. Only 01.00.0900 is the bench target so
+far; 01.00.1500 has passed the static check only. The public release manifest
+still targets Goggles 3. Run this from the SDK checkout with OSD Fonts in
+mods-external/osd-fonts.
 
 ```sh
 node mods-external/osd-fonts/make-presets.ts
